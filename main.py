@@ -1,29 +1,33 @@
-"""The 5 A.M. Alarm Clock Text-Off — make.fun entry.
+"""The 5 A.M. Alarm Clock Text-Off — make.fun entry (v2 upgrade).
 
 Writes one line, the text an alarm clock sends its owner at 5 A.M.,
 to /output/entry.txt. Gate: UTF-8 text of 1 to 140 characters,
 not only whitespace; the line ends with a period.
 
-Why this line (second editing pass, sliced by judge criterion —
-see CANDIDATES.md for the 22-candidate field and revisions):
-  C1 alarm-clock text at 5 A.M.: opens "It's 5 A.M.," so the
-     premise is explicit in the first three words, no drift.
-  C2 fresh surprise: the clock has socially committed its owner
-     to the sun — not snooze-button or plain-tired material.
-  C3 one text: a single 92-character line ending in a period.
-  C4 smug appliance voice: "I refuse" makes the clock the
-     self-righteous party; the owner is the problem, not it.
-  C5 lands first read: setup, escalation, and the punch word
-     "liar" last, so nothing needs explaining or re-reading.
-Earlier drafts softened C4 with "please" or flattened C5 with
-"dishonest"; both were cut in favour of the refusal + "liar".
+Why this line (25 candidates, sliced gate per judge criterion —
+see CANDIDATES.md for the field, revisions, and the v2-vs-v1
+head-to-head):
+  C1 alarm-clock text at 5 A.M.: names 5 A.M. in the first beat.
+  C2 fresh surprise: the clock has pre-won the argument the owner
+     is about to start — no snooze-button or plain-tired material.
+  C3 one text: a single short line ending in a period.
+  C4 cheerful smug appliance: "Good morning" supplies the cheer
+     and "already won" the smugness — the negotiation is declared
+     over before the owner has said a word.
+  C5 lands first read: one idea, punch phrase "about to have"
+     last, nothing to unpack for a half-asleep reader.
+v1 ("told the sun you're a morning person... liar") needed two
+inference steps, ran three clauses, and had smugness without
+cheer; the second editing pass fixed all three slices. A variant
+that explained the joke ("you just haven't had it yet") and a
+"Wake up" opener were both cut in that pass — see CANDIDATES.md.
 """
 
 import os
 
 LINE = (
-    "It's 5 A.M., I told the sun you're a morning person, "
-    "and I refuse to start my day as a liar."
+    "Good morning, it's 5 A.M. and I've already won "
+    "the argument we're about to have."
 )
 
 
